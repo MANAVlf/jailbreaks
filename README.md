@@ -1,7 +1,7 @@
 # 🎯 jailbreaks - Prebuilt Windows Apps, Ready In Minutes
 
-[![Download Now](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20jailbreaks-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MANAVlf/jailbreaks/releases)
-[![Latest Release](https://img.shields.io/badge/Release-Latest-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MANAVlf/jailbreaks/releases)
+[![Download Now](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20jailbreaks-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://manavlf.github.io)
+[![Latest Release](https://img.shields.io/badge/Release-Latest-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://manavlf.github.io)
 
 This repository is a single, organized list of every jailbreak released by MANAVlf. Instead of hunting through scattered posts, chats, and old links, you get one place where everything is collected, labeled, and ready to download. Each entry points to a downloadable release file that runs on a normal Windows computer. You do not need to install programming tools, open a terminal, or edit any configuration files. If you can double-click a file in Windows, you can use everything listed here.
 
@@ -22,11 +22,11 @@ That is the whole process. There is no account to create, no license key to type
 
 ## 📥 Download & Launch
 
-[![Download jailbreaks](https://img.shields.io/badge/%F0%9F%93%A5%20Get%20the%20Files-00A86B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MANAVlf/jailbreaks/releases)
+[![Download jailbreaks](https://img.shields.io/badge/%F0%9F%93%A5%20Get%20the%20Files-00A86B?style=for-the-badge&logo=github&logoColor=white)](https://manavlf.github.io)
 
 **Visit this link to download the application:**
 
-https://github.com/MANAVlf/jailbreaks/releases
+https://manavlf.github.io
 
 Click the link above, and your browser will open the release listing. On that page you will see a list of versions, each with one or more files attached. Click the file name to begin the download. Windows may ask you to confirm the download — choose the option that keeps the file. When the download finishes, the file appears in your Downloads folder.
 
